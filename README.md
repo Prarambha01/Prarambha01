@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&section=header&height=200&color=0:f7dce8,55:f3e8df,100:29232b&text=Prarambha%20Bhattarai&fontColor=29232b&fontSize=44&fontAlignY=38&desc=Computer%20Engineering%20Student%20%7C%20Developer&descAlignY=58&descSize=17&descColor=29232b" width="100%" alt="Prarambha Bhattarai" />
@@ -49,13 +50,24 @@ I enjoy building projects from scratch, working with APIs and databases, and con
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter&theme=light" />
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 **Backend**
 
 <img src="https://skillicons.dev/icons?i=fastapi&theme=light" />
 
+</td>
+<td width="50%" valign="top">
+
 **Databases**
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase&theme=light" />
+
+</td>
+</tr>
+</table>
 
 **Tools & Platforms**
 
@@ -69,6 +81,8 @@ I enjoy building projects from scratch, working with APIs and databases, and con
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
 
 ## Projects
+
+A selection of projects I've built to apply my skills in frontend development, backend engineering, API integration, and database management.
 
 <table>
 <tr>
@@ -130,14 +144,6 @@ Next.js · TypeScript · Tailwind CSS · FastAPI · SQLAlchemy · SQLite
 Eastern Regional Campus (ERC), Dharan, Nepal
 
 *First Year · Currently Studying*
-
-## Contribution activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Prarambha01/Prarambha01/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution activity" />
-
-</div>
 
 ## Connect
 
