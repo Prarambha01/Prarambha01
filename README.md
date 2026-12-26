@@ -1,16 +1,214 @@
-## Hi there 👋
+&#x20;\<div align="center">
 
-<!--
-**Prarambha01/Prarambha01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&section=header&height=200&color=0\:f7dce8,55\:f3e8df,100:29232b&text=Prarambha%20Bhattarai&fontColor=29232b&fontSize=44&fontAlignY=38&desc=Computer%20Engineering%20Student%20%7C%20Developer&descAlignY=58&descSize=17&descColor=29232b](https://capsule-render.vercel.app/api?type=waving\&section=header\&height=200\&color=0\:f7dce8,55\:f3e8df,100:29232b\&text=Prarambha%20Bhattarai\&fontColor=29232b\&fontSize=44\&fontAlignY=38\&desc=Computer%20Engineering%20Student%20%7C%20Developer\&descAlignY=58\&descSize=17\&descColor=29232b)" alt="Prarambha Bhattarai" width="100%"/>
 
-Here are some ideas to get you started:
+&#x20; \<p>
+&#x20;   \<a href="[https://github.com/Prarambha01](https://github.com/Prarambha01)">
+&#x20;     \<img src="[https://img.shields.io/badge/GitHub-Prarambha01-29232b?style=for-the-badge&logo=github&logoColor=f7dce8](https://img.shields.io/badge/GitHub-Prarambha01-29232b?style=for-the-badge\&logo=github\&logoColor=f7dce8)" alt="GitHub"/>
+&#x20;   \</a>
+&#x20;   \<a href="mailto\:prarambha1bhattarai\@gmail.com">
+&#x20;     \<img src="[https://img.shields.io/badge/Email-Contact%20Me-cb8da8?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-cb8da8?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
+&#x20;   \</a>
+&#x20; \</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+&#x20; \<p>\<em>Building practical projects, exploring technology, and learning by doing.\</em>\</p>
+
+&#x20; \<p>
+&#x20;   \<a href="#about-me">About\</a> ·
+&#x20;   \<a href="#tech-stack">Tech Stack\</a> ·
+&#x20;   \<a href="#projects">Projects\</a> ·
+&#x20;   \<a href="#github-statistics">Stats\</a> ·
+&#x20;   \<a href="#education">Education\</a> ·
+&#x20;   \<a href="#connect">Connect\</a>
+&#x20; \</p>
+
+\</div>
+
+\<br/>
+
+## About me
+
+Hi, I'm **Prarambha Bhattarai**, a Computer Engineering student at **Eastern Regional Campus (ERC), Dharan, Nepal**.
+
+I'm interested in software development, backend systems, web technologies, and exploring how different technologies work together to solve real-world problems.
+
+I enjoy building projects from scratch, working with APIs and databases, and continuously improving my development skills through hands-on experience.
+
+\<table>
+&#x20; \<tr>
+&#x20;   \<td width="150" valign="top">\<b>Education\</b>\</td>
+&#x20;   \<td>Computer Engineering – ERC, Dharan\</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td valign="top">\<b>Interests\</b>\</td>
+&#x20;   \<td>Software Development, Backend Development, Web Development and AI\</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td valign="top">\<b>Currently learning\</b>\</td>
+&#x20;   \<td>FastAPI, React, Database Management and Full-Stack Development\</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td valign="top">\<b>Location\</b>\</td>
+&#x20;   \<td>Nepal\</td>
+&#x20; \</tr>
+\</table>
+
+\<br/>
+
+## Tech stack
+
+Technologies and tools I have worked with or am currently learning.
+
+\<table>
+&#x20; \<tr>
+&#x20;   \<td width="150" valign="middle">\<b>Languages\</b>\</td>
+&#x20;   \<td>
+&#x20;     \<img src="[https://skillicons.dev/icons?i=python,js,php,java,html,css&theme=light](https://skillicons.dev/icons?i=python,js,php,java,html,css\&theme=light)" alt="Python, JavaScript, PHP, Java, HTML and CSS"/>
+&#x20;   \</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td valign="middle">\<b>Frontend\</b>\</td>
+&#x20;   \<td>
+&#x20;     \<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter&theme=light](https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter\&theme=light)" alt="React, Next.js, Tailwind CSS and Flutter"/>
+&#x20;   \</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td valign="middle">\<b>Backend\</b>\</td>
+&#x20;   \<td>
+&#x20;     \<img src="[https://skillicons.dev/icons?i=fastapi&theme=light](https://skillicons.dev/icons?i=fastapi\&theme=light)" alt="FastAPI"/>
+&#x20;   \</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td valign="middle">\<b>Databases\</b>\</td>
+&#x20;   \<td>
+&#x20;     \<img src="[https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase&theme=light](https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase\&theme=light)" alt="PostgreSQL, MySQL, SQLite and Supabase"/>
+&#x20;   \</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td valign="middle">\<b>Tools & Platforms\</b>\</td>
+&#x20;   \<td>
+&#x20;     \<img src="[https://skillicons.dev/icons?i=git,github,postman,vercel,vscode&theme=light](https://skillicons.dev/icons?i=git,github,postman,vercel,vscode\&theme=light)" alt="Git, GitHub, Postman, Vercel and VS Code"/>
+&#x20;   \</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td valign="middle">\<b>Python Libraries\</b>\</td>
+&#x20;   \<td>
+&#x20;     \<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)" alt="NumPy"/>
+&#x20;     \<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)" alt="Pandas"/>
+&#x20;     \<img src="[https://img.shields.io/badge/Matplotlib-11557c?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Matplotlib-11557c?style=flat-square\&logo=python\&logoColor=white)" alt="Matplotlib"/>
+&#x20;     \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square\&logo=streamlit\&logoColor=white)" alt="Streamlit"/>
+&#x20;   \</td>
+&#x20; \</tr>
+\</table>
+
+\<br/>
+
+## Projects
+
+A selection of projects I've built to apply my skills in frontend development, backend engineering, API integration, and database management.
+
+\<table>
+&#x20; \<tr>
+&#x20;   \<td width="50%" valign="top">
+&#x20;     \<h3>ExpenseTracker\</h3>
+&#x20;     \<p>A full-stack personal finance management application that allows users to track income and expenses, manage categories, view financial summaries, and organize transactions. Includes user authentication and currency selection.\</p>
+&#x20;     \<p>\<sub>\<b>React\</b> · \<b>Tailwind CSS\</b> · \<b>FastAPI\</b> · \<b>PostgreSQL\</b> · \<b>Supabase\</b>\</sub>\</p>
+&#x20;     \<p>
+&#x20;       \<a href="[https://github.com/Prarambha01/TrackExpenses](https://github.com/Prarambha01/TrackExpenses)">\<b>GitHub Repository →\</b>\</a>
+&#x20;     \</p>
+&#x20;   \</td>
+&#x20;   \<td width="50%" valign="top">
+&#x20;     \<h3>SmartMenu\</h3>
+&#x20;     \<p>A QR-based restaurant menu management system that allows restaurant owners to manage food categories, dishes, prices, images, and availability. Customers can scan a QR code to access the restaurant's digital menu.\</p>
+&#x20;     \<p>\<sub>\<b>Next.js\</b> · \<b>TypeScript\</b> · \<b>Tailwind CSS\</b> · \<b>FastAPI\</b> · \<b>SQLAlchemy\</b> · \<b>SQLite\</b>\</sub>\</p>
+&#x20;     \<p>
+&#x20;       \<a href="[https://github.com/Prarambha01/smartMenusystem](https://github.com/Prarambha01/smartMenusystem)">\<b>GitHub Repository →\</b>\</a>
+&#x20;     \</p>
+&#x20;   \</td>
+&#x20; \</tr>
+\</table>
+
+\<br/>
+
+## GitHub statistics
+
+\<div align="center">
+
+\<img
+&#x20;src="[https://github-readme-stats.vercel.app/api?username=Prarambha01&show_icons=true&hide_border=true&border_radius=12&bg_color=29232b&title_color=f7dce8&text_color=f5eee9&icon_color=cb8da8](https://github-readme-stats.vercel.app/api?username=Prarambha01\&show_icons=true\&hide_border=true\&border_radius=12\&bg_color=29232b\&title_color=f7dce8\&text_color=f5eee9\&icon_color=cb8da8)"
+&#x20;alt="GitHub statistics"
+&#x20;height="170"
+/>
+
+\<img
+&#x20;src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Prarambha01&layout=compact&hide_border=true&border_radius=12&bg_color=29232b&title_color=f7dce8&text_color=f5eee9](https://github-readme-stats.vercel.app/api/top-langs/?username=Prarambha01\&layout=compact\&hide_border=true\&border_radius=12\&bg_color=29232b\&title_color=f7dce8\&text_color=f5eee9)"
+&#x20;alt="Most used programming languages"
+&#x20;height="170"
+/>
+
+&#x20; \<br/>
+
+\<img
+&#x20;src="[https://streak-stats.demolab.com/?user=Prarambha01&hide_border=true&border_radius=12&background=29232b&ring=cb8da8&fire=f7dce8&currStreakLabel=f7dce8&sideLabels=f5eee9&currStreakNum=f5eee9&sideNums=f5eee9&dates=c9bfc5](https://streak-stats.demolab.com/?user=Prarambha01\&hide_border=true\&border_radius=12\&background=29232b\&ring=cb8da8\&fire=f7dce8\&currStreakLabel=f7dce8\&sideLabels=f5eee9\&currStreakNum=f5eee9\&sideNums=f5eee9\&dates=c9bfc5)"
+&#x20;alt="GitHub contribution streak"
+&#x20;width="70%"
+/>
+
+\</div>
+
+\<br/>
+
+## Education
+
+\<table>
+&#x20; \<tr>
+&#x20;   \<td valign="top">
+&#x20;     \<h3>Computer Engineering\</h3>
+&#x20;     \<p>Eastern Regional Campus (ERC), Dharan, Nepal\</p>
+&#x20;     \<p>\<sub>\<b>FIRST YEAR · CURRENTLY STUDYING\</b>\</sub>\</p>
+&#x20;   \</td>
+&#x20; \</tr>
+\</table>
+
+\<br/>
+
+## Contribution activity
+
+\<div align="center">
+&#x20; \<picture>
+&#x20;   \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/Prarambha01/Prarambha01/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Prarambha01/Prarambha01/output/github-contribution-grid-snake-dark.svg)"/>
+&#x20;   \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/Prarambha01/Prarambha01/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Prarambha01/Prarambha01/output/github-contribution-grid-snake.svg)"/>
+&#x20;   \<img
+&#x20;     src="[https://raw.githubusercontent.com/Prarambha01/Prarambha01/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Prarambha01/Prarambha01/output/github-contribution-grid-snake.svg)"
+&#x20;     alt="GitHub contribution activity"
+&#x20;     width="100%"
+&#x20;   />
+&#x20; \</picture>
+\</div>
+
+\<br/>
+
+## Connect
+
+\<div align="center">
+
+&#x20; \<a href="[https://github.com/Prarambha01](https://github.com/Prarambha01)">     \<img src="[https://img.shields.io/badge/GitHub-29232b?style=for-the-badge&logo=github&logoColor=f7dce8](https://img.shields.io/badge/GitHub-29232b?style=for-the-badge\&logo=github\&logoColor=f7dce8)" alt="GitHub"/>   \</a>
+
+&#x20; \<a href="mailto\:prarambha1bhattarai\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-cb8da8?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-cb8da8?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a>
+
+\</div>
+
+\<br/>
+
+\<div align="center">
+
+&#x20; \<p>\<em>"Learn continuously. Build consistently. Improve every day."\</em>\</p>
+&#x20; \<sub>Thanks for visiting my profile!\</sub>
+
+\<img
+&#x20;src="[https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:29232b,45\:f3e8df,100\:f7dce8](https://capsule-render.vercel.app/api?type=waving\&section=footer\&height=120\&color=0:29232b,45\:f3e8df,100\:f7dce8)"
+&#x20;alt=""
+&#x20;width="100%"
+/>
+
+\</div>
