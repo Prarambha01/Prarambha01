@@ -5,10 +5,10 @@
 
 <p>
   <a href="https://github.com/Prarambha01">
-    <img src="https://img.shields.io/badge/GitHub-Prarambha01-29232b?style=for-the-badge&logo=github&logoColor=f7dce8" />
+    <img src="https://img.shields.io/badge/GitHub-Prarambha01-29232b?style=for-the-badge&logo=github&logoColor=f7dce8" alt="GitHub" />
   </a>
   <a href="mailto:prarambha1bhattarai@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-cb8da8?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-cb8da8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -42,43 +42,13 @@ I enjoy building projects from scratch, working with APIs and databases, and con
 
 ## Tech stack
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,js,php,java,html,css&theme=light" />
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter&theme=light" />
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**Backend**
-
-<img src="https://skillicons.dev/icons?i=fastapi&theme=light" />
-
-</td>
-<td width="50%" valign="top">
-
-**Databases**
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase&theme=light" />
-
-</td>
-</tr>
-</table>
-
-**Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=git,github,postman,vercel,vscode&theme=light" />
-
-**Python Libraries**
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557c?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+| Category | Technologies |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,js,php,java&theme=light" alt="Python, JavaScript, PHP and Java" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,flutter&theme=light" alt="HTML, CSS, React, Next.js, Tailwind CSS and Flutter" /> |
+| **Backend & Databases** | <img src="https://skillicons.dev/icons?i=fastapi,postgres,mysql,sqlite,supabase&theme=light" alt="FastAPI, PostgreSQL, MySQL, SQLite and Supabase" /> |
+| **Tools & Platforms** | <img src="https://skillicons.dev/icons?i=git,github,postman,vercel,vscode&theme=light" alt="Git, GitHub, Postman, Vercel and VS Code" /> |
+| **Python Libraries** | <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/Matplotlib-11557c?style=flat-square&logo=python&logoColor=white" alt="Matplotlib" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" /> |
 
 ## Projects
 
@@ -127,13 +97,13 @@ Next.js · TypeScript · Tailwind CSS · FastAPI · SQLAlchemy · SQLite
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Prarambha01&show_icons=true&hide_border=true&border_radius=12&bg_color=29232b&title_color=f7dce8&text_color=f5eee9&icon_color=cb8da8" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Prarambha01&show_icons=true&hide_border=true&border_radius=12&bg_color=29232b&title_color=f7dce8&text_color=f5eee9&icon_color=cb8da8" alt="GitHub statistics" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prarambha01&layout=compact&hide_border=true&border_radius=12&bg_color=29232b&title_color=f7dce8&text_color=f5eee9" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prarambha01&layout=compact&hide_border=true&border_radius=12&bg_color=29232b&title_color=f7dce8&text_color=f5eee9" alt="Most used programming languages" />
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=Prarambha01&hide_border=true&border_radius=12&background=29232b&ring=cb8da8&fire=f7dce8&currStreakLabel=f7dce8&sideLabels=f5eee9&currStreakNum=f5eee9&sideNums=f5eee9&dates=c9bfc5" />
+<img width="70%" src="https://streak-stats.demolab.com/?user=Prarambha01&hide_border=true&border_radius=12&background=29232b&ring=cb8da8&fire=f7dce8&currStreakLabel=f7dce8&sideLabels=f5eee9&currStreakNum=f5eee9&sideNums=f5eee9&dates=c9bfc5" alt="GitHub contribution streak" />
 
 </div>
 
@@ -150,11 +120,11 @@ Eastern Regional Campus (ERC), Dharan, Nepal
 <div align="center">
 
 <a href="https://github.com/Prarambha01">
-  <img src="https://img.shields.io/badge/GitHub-29232b?style=for-the-badge&logo=github&logoColor=f7dce8" />
+  <img src="https://img.shields.io/badge/GitHub-29232b?style=for-the-badge&logo=github&logoColor=f7dce8" alt="GitHub" />
 </a>
 
 <a href="mailto:prarambha1bhattarai@gmail.com">
-  <img src="https://img.shields.io/badge/Email-cb8da8?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-cb8da8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
 <br/><br/>
@@ -166,6 +136,6 @@ Eastern Regional Campus (ERC), Dharan, Nepal
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:29232b,45:f3e8df,100:f7dce8" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:29232b,45:f3e8df,100:f7dce8" width="100%" alt="" />
 
 </div>
